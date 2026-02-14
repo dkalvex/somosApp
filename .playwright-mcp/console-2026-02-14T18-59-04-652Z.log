@@ -1,0 +1,8 @@
+[    1157ms] ReferenceError: exports is not defined
+    at 76513 (http://localhost:8080/bundle.312f603a8007ac86ff1b.js:2:1862293)
+    at n (http://localhost:8080/bundle.312f603a8007ac86ff1b.js:2:2037461)
+    at 63922 (http://localhost:8080/bundle.312f603a8007ac86ff1b.js:2:826)
+    at n (http://localhost:8080/bundle.312f603a8007ac86ff1b.js:2:2037461)
+    at http://localhost:8080/bundle.312f603a8007ac86ff1b.js:2:2037875
+    at http://localhost:8080/bundle.312f603a8007ac86ff1b.js:2:2038042
+[    1185ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8080/favicon.ico:0

@@ -1,0 +1,15 @@
+[     278ms] ReferenceError: exports is not defined
+    at eval (webpack://SomosIglesia/./node_modules/@react-navigation/native/lib/module/index.js?:2:23)
+    at ./node_modules/@react-navigation/native/lib/module/index.js (http://localhost:9000/bundle.bd9473021dd6fd424b41.js:14327:1)
+    at __webpack_require__ (http://localhost:9000/bundle.bd9473021dd6fd424b41.js:14404:32)
+    at fn (http://localhost:9000/bundle.bd9473021dd6fd424b41.js:14586:21)
+    at eval (webpack://SomosIglesia/./App.tsx?:1:942)
+    at ./App.tsx (http://localhost:9000/bundle.bd9473021dd6fd424b41.js:18:1)
+    at __webpack_require__ (http://localhost:9000/bundle.bd9473021dd6fd424b41.js:14404:32)
+    at fn (http://localhost:9000/bundle.bd9473021dd6fd424b41.js:14586:21)
+    at eval (webpack://SomosIglesia/./web/index.tsx?:1:378)
+    at ./web/index.tsx (http://localhost:9000/bundle.bd9473021dd6fd424b41.js:4780:1)
+[     282ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:0
+[     282ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 1:1797-1864
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:0
+[     288ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:9000/favicon.ico:0
