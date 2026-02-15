@@ -1,33 +1,40 @@
 export const colors = {
-  // Primary - Deep Navy
-  primary: '#1B2A4A',
-  primaryLight: '#2C3E6B',
-  primaryDark: '#0F1A30',
+  // Primary - Black
+  primary: '#000000',
+  primaryLight: '#1A1A1A',
+  primaryDark: '#000000',
 
-  // Secondary - Warm Gold
-  secondary: '#D4A843',
-  secondaryLight: '#E4C36A',
-  secondaryDark: '#B08A2E',
+  // Secondary - Dark Brown
+  secondary: '#321D08',
+  secondaryLight: '#4A3018',
+  secondaryDark: '#1E1005',
 
-  // Accent
-  accent: '#E85D3A',
+  // Accent - Olive/Taupe
+  accent: '#6B6A61',
 
-  // Neutrals
+  // Neutrals (dark theme)
   white: '#FFFFFF',
-  background: '#F5F5F5',
-  surface: '#FFFFFF',
-  surfaceVariant: '#F0EDE8',
-  text: '#1C1B1F',
-  textSecondary: '#49454F',
-  textTertiary: '#79747E',
-  disabled: '#C4C4C4',
-  border: '#E0E0E0',
+  background: '#292929',
+  surface: '#333333',
+  surfaceVariant: '#3A3A3A',
+  text: '#EAE6DD',
+  textSecondary: '#CAC6C3',
+  textTertiary: '#6B6A61',
+  disabled: '#4A4A4A',
+  border: '#3E3E3E',
+
+  // Brand accent tones
+  cream: '#EAE6DD',
+  warmGray: '#CAC6C3',
+  brown: '#321D08',
+  brownLight: '#5C3D1A',
+  olive: '#6B6A61',
 
   // Semantic
-  error: '#BA1A1A',
-  success: '#2E7D32',
-  warning: '#F57C00',
-  info: '#1565C0',
+  error: '#CF6679',
+  success: '#4CAF50',
+  warning: '#FFB74D',
+  info: '#64B5F6',
 
   // Live
   liveRed: '#FF0000',

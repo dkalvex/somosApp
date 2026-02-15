@@ -20,7 +20,13 @@
     "comments": "{{count}} comments",
     "images": "{{count}} images",
     "postedAgo": "{{time}} ago",
-    "postDetail": "Post"
+    "postDetail": "Post",
+    "sermones": "SERMONS",
+    "eventos": "EVENTS",
+    "faro": "FARO",
+    "faroTitle": "Faro",
+    "faroComingSoon": "Coming soon",
+    "faroDescription": "We are preparing something special for you."
   },
   "church": {
     "title": "Our Church",

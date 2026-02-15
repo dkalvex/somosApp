@@ -1,0 +1,24 @@
+[    1245ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[    1275ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[    1307ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[    1307ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[    1359ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:9091/favicon.ico:0
+[  141151ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  141151ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  141189ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  141189ms] [WARNING] [HMR] Error: Aborted because ./src/components/navigation/CustomTabBar.tsx is not accepted
+Update propagation: ./src/components/navigation/CustomTabBar.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.3642055e5ac1744d9192.js:8783:31)
+    at http://localhost:9091/bundle.3642055e5ac1744d9192.js:8489:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.3642055e5ac1744d9192.js:8488:54)
+    at http://localhost:9091/bundle.3642055e5ac1744d9192.js:8459:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.3642055e5ac1744d9192.js:8413:48)
+    at http://localhost:9091/bundle.3642055e5ac1744d9192.js:8457:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  141492ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  141521ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  141562ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  141562ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645

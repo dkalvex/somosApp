@@ -7,7 +7,7 @@ const webStubs = path.resolve(appDirectory, 'web', 'stubs');
 
 const babelLoaderConfig = {
   test: /\.(ts|tsx|js|jsx)$/,
-  exclude: /node_modules\/(?!(react-native-paper|react-native-safe-area-context|react-native-screens|@react-native-async-storage|react-native-vector-icons|@react-navigation|react-native-youtube-iframe|zustand|react-i18next|use-sync-external-store|html-parse-stringify)\/).*/,
+  exclude: /node_modules\/(?!(react-native-paper|react-native-safe-area-context|react-native-screens|@react-native-async-storage|react-native-vector-icons|@react-navigation|react-native-youtube-iframe|react-native-svg|zustand|react-i18next|use-sync-external-store|html-parse-stringify)\/).*/,
   use: {
     loader: 'babel-loader',
     options: {

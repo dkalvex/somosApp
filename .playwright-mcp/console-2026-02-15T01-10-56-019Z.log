@@ -1,0 +1,214 @@
+[     117ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[     128ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[     150ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[     151ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[     186ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[  542246ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  542246ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  542311ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  542311ms] [WARNING] [HMR] Error: Aborted because ./src/navigation/HomeStackNavigator.tsx is not accepted
+Update propagation: ./src/navigation/HomeStackNavigator.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.dc1d054d0dcd7e4a25b9.js:8431:31)
+    at http://localhost:9091/bundle.dc1d054d0dcd7e4a25b9.js:8137:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.dc1d054d0dcd7e4a25b9.js:8136:54)
+    at http://localhost:9091/bundle.dc1d054d0dcd7e4a25b9.js:8107:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.dc1d054d0dcd7e4a25b9.js:8061:48)
+    at http://localhost:9091/bundle.dc1d054d0dcd7e4a25b9.js:8105:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  542614ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  542642ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  542683ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  542684ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  542728ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[  600319ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  600319ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  600361ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  600361ms] [WARNING] [HMR] Error: Aborted because ./src/navigation/HomeStackNavigator.tsx is not accepted
+Update propagation: ./src/navigation/HomeStackNavigator.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.c3009fa4bd93fb33ec20.js:8442:31)
+    at http://localhost:9091/bundle.c3009fa4bd93fb33ec20.js:8148:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.c3009fa4bd93fb33ec20.js:8147:54)
+    at http://localhost:9091/bundle.c3009fa4bd93fb33ec20.js:8118:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.c3009fa4bd93fb33ec20.js:8072:48)
+    at http://localhost:9091/bundle.c3009fa4bd93fb33ec20.js:8116:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  600642ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  600677ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  600729ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  600730ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  600784ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[  633942ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  633942ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  633984ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  633984ms] [WARNING] [HMR] Error: Aborted because ./src/navigation/HomeStackNavigator.tsx is not accepted
+Update propagation: ./src/navigation/HomeStackNavigator.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.c3fc49821168aac8accb.js:8442:31)
+    at http://localhost:9091/bundle.c3fc49821168aac8accb.js:8148:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.c3fc49821168aac8accb.js:8147:54)
+    at http://localhost:9091/bundle.c3fc49821168aac8accb.js:8118:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.c3fc49821168aac8accb.js:8072:48)
+    at http://localhost:9091/bundle.c3fc49821168aac8accb.js:8116:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  634286ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  634312ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  634357ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  634358ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  634400ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[  654416ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  654416ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  654455ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  654455ms] [WARNING] [HMR] Error: Aborted because ./src/screens/home/HomeScreen.tsx is not accepted
+Update propagation: ./src/screens/home/HomeScreen.tsx -> ./src/navigation/HomeStackNavigator.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.b4bbaa5c7a488689033a.js:8442:31)
+    at http://localhost:9091/bundle.b4bbaa5c7a488689033a.js:8148:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.b4bbaa5c7a488689033a.js:8147:54)
+    at http://localhost:9091/bundle.b4bbaa5c7a488689033a.js:8118:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.b4bbaa5c7a488689033a.js:8072:48)
+    at http://localhost:9091/bundle.b4bbaa5c7a488689033a.js:8116:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  654756ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  654789ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  654836ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  654836ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  654876ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[  662522ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  662522ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  662564ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  662564ms] [WARNING] [HMR] Error: Aborted because ./src/navigation/HomeStackNavigator.tsx is not accepted
+Update propagation: ./src/navigation/HomeStackNavigator.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.25f7ed4d10c7f697f51e.js:8442:31)
+    at http://localhost:9091/bundle.25f7ed4d10c7f697f51e.js:8148:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.25f7ed4d10c7f697f51e.js:8147:54)
+    at http://localhost:9091/bundle.25f7ed4d10c7f697f51e.js:8118:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.25f7ed4d10c7f697f51e.js:8072:48)
+    at http://localhost:9091/bundle.25f7ed4d10c7f697f51e.js:8116:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  662855ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  662889ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  662934ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  662934ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  662971ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[  698575ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  698575ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  698628ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  698628ms] [WARNING] [HMR] Error: Aborted because ./src/screens/home/HomeScreen.tsx is not accepted
+Update propagation: ./src/screens/home/HomeScreen.tsx -> ./src/navigation/HomeStackNavigator.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.c8b2711e48b78f9099fb.js:8442:31)
+    at http://localhost:9091/bundle.c8b2711e48b78f9099fb.js:8148:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.c8b2711e48b78f9099fb.js:8147:54)
+    at http://localhost:9091/bundle.c8b2711e48b78f9099fb.js:8118:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.c8b2711e48b78f9099fb.js:8072:48)
+    at http://localhost:9091/bundle.c8b2711e48b78f9099fb.js:8116:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[  698923ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  698955ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[  699009ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  699010ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[  699054ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[ 1957353ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1957354ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1957394ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 1957394ms] [WARNING] [HMR] Error: Aborted because ./src/i18n/locales/es.json is not accepted
+Update propagation: ./src/i18n/locales/es.json -> ./src/i18n/index.ts -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.d3aebbb9fb6efb4dde4b.js:8442:31)
+    at http://localhost:9091/bundle.d3aebbb9fb6efb4dde4b.js:8148:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.d3aebbb9fb6efb4dde4b.js:8147:54)
+    at http://localhost:9091/bundle.d3aebbb9fb6efb4dde4b.js:8118:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.d3aebbb9fb6efb4dde4b.js:8072:48)
+    at http://localhost:9091/bundle.d3aebbb9fb6efb4dde4b.js:8116:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 1957665ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 1957694ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 1957739ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1957739ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1957776ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[ 1962254ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1962254ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1962289ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 1962289ms] [WARNING] [HMR] Error: Aborted because ./src/i18n/locales/en.json is not accepted
+Update propagation: ./src/i18n/locales/en.json -> ./src/i18n/index.ts -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.67294ea13f50af4fb65a.js:8442:31)
+    at http://localhost:9091/bundle.67294ea13f50af4fb65a.js:8148:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.67294ea13f50af4fb65a.js:8147:54)
+    at http://localhost:9091/bundle.67294ea13f50af4fb65a.js:8118:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.67294ea13f50af4fb65a.js:8072:48)
+    at http://localhost:9091/bundle.67294ea13f50af4fb65a.js:8116:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 1962594ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 1962622ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 1962663ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1962663ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1962702ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[ 1997328ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1997328ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1997361ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 1997361ms] [WARNING] [HMR] Error: Aborted because ./src/navigation/HomeStackNavigator.tsx is not accepted
+Update propagation: ./src/navigation/HomeStackNavigator.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.4fd87fdf3e2392df7962.js:8442:31)
+    at http://localhost:9091/bundle.4fd87fdf3e2392df7962.js:8148:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.4fd87fdf3e2392df7962.js:8147:54)
+    at http://localhost:9091/bundle.4fd87fdf3e2392df7962.js:8118:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.4fd87fdf3e2392df7962.js:8072:48)
+    at http://localhost:9091/bundle.4fd87fdf3e2392df7962.js:8116:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 1997691ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 1997720ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 1997769ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1997770ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 1997814ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440
+[ 2014046ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 2014046ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 2014086ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 2014086ms] [WARNING] [HMR] Error: Aborted because ./src/screens/home/HomeScreen.tsx is not accepted
+Update propagation: ./src/screens/home/HomeScreen.tsx -> ./src/navigation/HomeStackNavigator.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.d13eec2fd9c610d3e98e.js:8464:31)
+    at http://localhost:9091/bundle.d13eec2fd9c610d3e98e.js:8170:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.d13eec2fd9c610d3e98e.js:8169:54)
+    at http://localhost:9091/bundle.d13eec2fd9c610d3e98e.js:8140:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.d13eec2fd9c610d3e98e.js:8094:48)
+    at http://localhost:9091/bundle.d13eec2fd9c610d3e98e.js:8138:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 2014373ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 2014403ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 2014443ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 2014443ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 2032852ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 2032852ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 2032886ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 2032886ms] [WARNING] [HMR] Error: Aborted because ./src/screens/home/HomeScreen.tsx is not accepted
+Update propagation: ./src/screens/home/HomeScreen.tsx -> ./src/navigation/HomeStackNavigator.tsx -> ./src/navigation/RootNavigator.tsx -> ./App.tsx -> ./web/index.tsx
+    at applyHandler (http://localhost:9091/bundle.db68fefd14f7a6a2724c.js:8475:31)
+    at http://localhost:9091/bundle.db68fefd14f7a6a2724c.js:8181:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:9091/bundle.db68fefd14f7a6a2724c.js:8180:54)
+    at http://localhost:9091/bundle.db68fefd14f7a6a2724c.js:8151:26
+    at waitForBlockingPromises (http://localhost:9091/bundle.db68fefd14f7a6a2724c.js:8105:48)
+    at http://localhost:9091/bundle.db68fefd14f7a6a2724c.js:8149:24 @ webpack://SomosIglesia/./node_modules/webpack/hot/log.js?:36
+[ 2033212ms] [WARNING] "shadow*" style props are deprecated. Use "boxShadow". @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 2033240ms] [WARNING] props.pointerEvents is deprecated. Use style.pointerEvents @ webpack://SomosIglesia/./node_modules/react-native-web/dist/modules/warnOnce/index.js?:27
+[ 2033280ms] [WARNING] [webpack-dev-server] Warnings while compiling. @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 2033280ms] [WARNING] [webpack-dev-server] WARNING in ./node_modules/react-native-paper/lib/module/components/MaterialCommunityIcon.js 31:11-78
+Module not found: Error: Can't resolve '@react-native-vector-icons/material-design-icons' in 'I:\repos\somosApp\node_modules\react-native-paper\lib\module\components' @ webpack://SomosIglesia/./node_modules/webpack-dev-server/client/modules/logger/index.js?:645
+[ 2112536ms] [WARNING] Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md @ webpack://SomosIglesia/./node_modules/react-native-web/dist/vendor/react-native/Animated/NativeAnimatedHelper.js?:440

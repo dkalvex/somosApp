@@ -61,11 +61,8 @@ const styles = StyleSheet.create({
     backgroundColor: colors.surface,
     borderRadius: borderRadius.lg,
     overflow: 'hidden',
-    elevation: 1,
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 1 },
-    shadowOpacity: 0.08,
-    shadowRadius: 2,
+    borderWidth: 0.5,
+    borderColor: colors.border,
   },
   thumbnailContainer: {
     width: 160,
@@ -96,6 +93,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontWeight: '600',
+    color: colors.cream,
     marginBottom: spacing.xs,
   },
   meta: {
@@ -103,7 +101,7 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   metaText: {
-    color: colors.textTertiary,
+    color: colors.olive,
     fontSize: 12,
   },
 });

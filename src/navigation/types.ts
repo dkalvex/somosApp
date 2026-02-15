@@ -2,6 +2,8 @@ import type { NavigatorScreenParams } from '@react-navigation/native';
 
 export type HomeStackParamList = {
   Home: undefined;
+  Sermones: undefined;
+  Faro: undefined;
   VideoPlayer: { videoId: string; title: string };
   PostDetail: { postId: string };
 };

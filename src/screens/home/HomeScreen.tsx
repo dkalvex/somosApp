@@ -1,115 +1,131 @@
-import React, { useEffect, useCallback } from 'react';
-import { ScrollView, StyleSheet, RefreshControl, View } from 'react-native';
+import React from 'react';
+import {
+  View,
+  StyleSheet,
+  Image,
+  TouchableOpacity,
+  Dimensions,
+  ImageSourcePropType,
+} from 'react-native';
 import { Text } from 'react-native-paper';
 import { useTranslation } from 'react-i18next';
 import { useNavigation } from '@react-navigation/native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { HomeStackParamList } from '../../navigation/types';
-import { useInstagramStore } from '../../stores/useInstagramStore';
-import { useYouTubeStore } from '../../stores/useYouTubeStore';
-import { useRefreshControl } from '../../hooks/useRefreshControl';
-import { useIsLive } from '../../hooks/useIsLive';
-import { LiveBanner } from '../../components/home/LiveBanner';
-import { InstagramPostList } from '../../components/home/InstagramPostList';
-import { YouTubeVideoList } from '../../components/home/YouTubeVideoList';
-import { LoadingSpinner } from '../../components/common/LoadingSpinner';
-import { spacing } from '../../theme';
+import type { RootTabParamList } from '../../navigation/types';
+import type { CompositeNavigationProp } from '@react-navigation/native';
+import type { BottomTabNavigationProp } from '@react-navigation/bottom-tabs';
+import { colors } from '../../theme';
 
-type NavProp = NativeStackNavigationProp<HomeStackParamList, 'Home'>;
+const logo = require('../../assets/images/logo.png');
+const sermonesImg = require('../../assets/images/sermones.jpg');
+const faroImg = require('../../assets/images/faro.jpg');
+const eventosImg = require('../../assets/images/eventos.jpg');
+
+const { height: SCREEN_HEIGHT } = Dimensions.get('window');
+
+type NavProp = CompositeNavigationProp<
+  NativeStackNavigationProp<HomeStackParamList, 'Home'>,
+  BottomTabNavigationProp<RootTabParamList>
+>;
+
+interface HeroCardProps {
+  image: ImageSourcePropType;
+  label: string;
+  onPress: () => void;
+}
+
+const HeroCard: React.FC<HeroCardProps> = ({ image, label, onPress }) => (
+  <TouchableOpacity
+    style={styles.card}
+    onPress={onPress}
+    activeOpacity={0.85}
+  >
+    <Image source={image} style={styles.cardImage} resizeMode="cover" />
+    <View style={styles.cardOverlay} />
+    <Text variant="displaySmall" style={styles.cardLabel}>
+      {label}
+    </Text>
+  </TouchableOpacity>
+);
 
 export const HomeScreen: React.FC = () => {
   const { t } = useTranslation();
   const navigation = useNavigation<NavProp>();
-
-  const { posts, isLoading: igLoading, loadPosts } = useInstagramStore();
-  const { videos, isLoading: ytLoading, loadVideos } = useYouTubeStore();
-  const { isLive, liveVideo } = useIsLive();
-
-  useEffect(() => {
-    loadPosts();
-    loadVideos();
-  }, [loadPosts, loadVideos]);
-
-  const handleRefresh = useCallback(async () => {
-    await Promise.all([
-      useInstagramStore.getState().refresh(),
-      useYouTubeStore.getState().refresh(),
-    ]);
-  }, []);
-
-  const { refreshing, onRefresh } = useRefreshControl(handleRefresh);
-
-  const handleVideoPress = (videoId: string, title: string) => {
-    navigation.navigate('VideoPlayer', { videoId, title });
-  };
-
-  const handlePostPress = (postId: string) => {
-    navigation.navigate('PostDetail', { postId });
-  };
-
-  const isLoading = igLoading || ytLoading;
-
-  if (isLoading && posts.length === 0 && videos.length === 0) {
-    return <LoadingSpinner />;
-  }
+  const insets = useSafeAreaInsets();
 
   return (
-    <ScrollView
-      style={styles.container}
-      contentContainerStyle={styles.content}
-      refreshControl={
-        <RefreshControl refreshing={refreshing} onRefresh={onRefresh} />
-      }
-    >
-      {isLive && liveVideo && (
-        <LiveBanner
-          video={liveVideo}
-          onPress={() =>
-            handleVideoPress(liveVideo.id, liveVideo.snippet.title)
-          }
+    <View style={[styles.container, { paddingTop: insets.top }]}>
+      {/* Logo Header */}
+      <View style={styles.logoContainer}>
+        <Image source={logo} style={styles.logo} resizeMode="contain" />
+      </View>
+
+      {/* Three Hero Cards */}
+      <View style={styles.cardsContainer}>
+        <HeroCard
+          image={sermonesImg}
+          label={t('home.sermones')}
+          onPress={() => navigation.navigate('Sermones')}
         />
-      )}
-
-      <View style={styles.section}>
-        <Text variant="titleLarge" style={styles.sectionTitle}>
-          {t('home.instagram')}
-        </Text>
-        <Text variant="bodyMedium" style={styles.sectionSubtitle}>
-          {t('home.instagramSubtitle')}
-        </Text>
-        <InstagramPostList posts={posts} onPostPress={handlePostPress} />
+        <HeroCard
+          image={faroImg}
+          label={t('home.faro')}
+          onPress={() => navigation.navigate('Faro')}
+        />
+        <HeroCard
+          image={eventosImg}
+          label={t('home.eventos')}
+          onPress={() => navigation.navigate('ChurchTab', { screen: 'ChurchInfo' })}
+        />
       </View>
-
-      <View style={styles.section}>
-        <Text variant="titleLarge" style={styles.sectionTitle}>
-          {t('home.youtube')}
-        </Text>
-        <Text variant="bodyMedium" style={styles.sectionSubtitle}>
-          {t('home.youtubeSubtitle')}
-        </Text>
-        <YouTubeVideoList videos={videos} onVideoPress={handleVideoPress} />
-      </View>
-    </ScrollView>
+    </View>
   );
 };
+
+// Cards fill available space below logo and above tab bar
+const LOGO_AREA_HEIGHT = 100;
+const TAB_BAR_HEIGHT = 50;
+const CARD_HEIGHT = (SCREEN_HEIGHT - LOGO_AREA_HEIGHT - TAB_BAR_HEIGHT) / 3;
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    backgroundColor: colors.background,
   },
-  content: {
-    paddingBottom: spacing.xl,
+  logoContainer: {
+    alignItems: 'center',
+    height: LOGO_AREA_HEIGHT,
+    justifyContent: 'center',
   },
-  section: {
-    marginTop: spacing.lg,
+  logo: {
+    height: 80,
+    width: 200,
   },
-  sectionTitle: {
-    fontWeight: '700',
-    paddingHorizontal: spacing.md,
+  cardsContainer: {
+    flex: 1,
   },
-  sectionSubtitle: {
-    paddingHorizontal: spacing.md,
-    marginBottom: spacing.sm,
-    opacity: 0.7,
+  card: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    overflow: 'hidden',
+  },
+  cardImage: {
+    ...StyleSheet.absoluteFillObject,
+    width: '100%',
+    height: '100%',
+  },
+  cardOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(0, 0, 0, 0.45)',
+  },
+  cardLabel: {
+    color: colors.cream,
+    fontWeight: '300',
+    letterSpacing: 6,
+    textTransform: 'uppercase',
+    fontSize: 32,
   },
 });

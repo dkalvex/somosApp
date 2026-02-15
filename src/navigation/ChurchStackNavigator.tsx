@@ -14,9 +14,10 @@ export const ChurchStackNavigator: React.FC = () => {
   return (
     <Stack.Navigator
       screenOptions={{
-        headerStyle: { backgroundColor: colors.primary },
-        headerTintColor: colors.white,
+        headerStyle: { backgroundColor: colors.background },
+        headerTintColor: colors.cream,
         headerTitleStyle: { fontWeight: '600' },
+        headerShadowVisible: false,
       }}
     >
       <Stack.Screen

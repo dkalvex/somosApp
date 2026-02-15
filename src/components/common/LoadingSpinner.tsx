@@ -9,7 +9,7 @@ export const LoadingSpinner: React.FC = () => {
 
   return (
     <View style={styles.container}>
-      <ActivityIndicator size="large" color={colors.primary} />
+      <ActivityIndicator size="large" color={colors.cream} />
       <Text variant="bodyMedium" style={styles.text}>
         {t('common.loading')}
       </Text>
@@ -23,8 +23,10 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     gap: 12,
+    backgroundColor: colors.background,
   },
   text: {
-    color: colors.textTertiary,
+    color: colors.olive,
+    letterSpacing: 1,
   },
 });

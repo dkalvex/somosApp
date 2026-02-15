@@ -20,7 +20,13 @@
     "comments": "{{count}} comentarios",
     "images": "{{count}} imágenes",
     "postedAgo": "Hace {{time}}",
-    "postDetail": "Publicación"
+    "postDetail": "Publicación",
+    "sermones": "SERMONES",
+    "eventos": "EVENTOS",
+    "faro": "FARO",
+    "faroTitle": "Faro",
+    "faroComingSoon": "Próximamente",
+    "faroDescription": "Estamos preparando algo especial para ti."
   },
   "church": {
     "title": "Nuestra Iglesia",

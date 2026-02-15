@@ -11,8 +11,8 @@ interface InstagramPostCardProps {
   onPress: (postId: string) => void;
 }
 
-const CARD_WIDTH = 200;
-const CARD_IMAGE_HEIGHT = 200;
+const CARD_WIDTH = 220;
+const CARD_IMAGE_HEIGHT = 220;
 
 export const InstagramPostCard: React.FC<InstagramPostCardProps> = ({ post, onPress }) => {
   const imageUri = post.media_type === 'VIDEO'
@@ -61,11 +61,8 @@ const styles = StyleSheet.create({
     backgroundColor: colors.surface,
     borderRadius: borderRadius.lg,
     overflow: 'hidden',
-    elevation: 2,
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 1 },
-    shadowOpacity: 0.1,
-    shadowRadius: 3,
+    borderWidth: 0.5,
+    borderColor: colors.border,
   },
   image: {
     width: CARD_WIDTH,
@@ -75,7 +72,7 @@ const styles = StyleSheet.create({
     position: 'absolute',
     top: spacing.sm,
     right: spacing.sm,
-    backgroundColor: 'rgba(0,0,0,0.6)',
+    backgroundColor: 'rgba(0,0,0,0.7)',
     borderRadius: borderRadius.sm,
     paddingHorizontal: 6,
     paddingVertical: 2,
@@ -84,7 +81,7 @@ const styles = StyleSheet.create({
     position: 'absolute',
     top: spacing.sm,
     right: spacing.sm,
-    backgroundColor: 'rgba(0,0,0,0.6)',
+    backgroundColor: 'rgba(0,0,0,0.7)',
     borderRadius: borderRadius.round,
     width: 28,
     height: 28,
@@ -92,14 +89,14 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   badgeText: {
-    color: colors.white,
+    color: colors.cream,
     fontWeight: '600',
   },
   info: {
     padding: spacing.sm,
   },
   caption: {
-    color: colors.textSecondary,
+    color: colors.warmGray,
     marginBottom: spacing.xs,
   },
   stats: {
@@ -107,6 +104,6 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   stat: {
-    color: colors.textTertiary,
+    color: colors.olive,
   },
 });

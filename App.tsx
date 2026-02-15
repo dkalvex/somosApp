@@ -19,7 +19,7 @@ function AppContent() {
 
   return (
     <NavigationContainer>
-      <StatusBar barStyle="light-content" backgroundColor={theme.colors.primary} />
+      <StatusBar barStyle="light-content" backgroundColor="#292929" />
       <RootNavigator />
     </NavigationContainer>
   );

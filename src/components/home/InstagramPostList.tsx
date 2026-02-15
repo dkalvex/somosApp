@@ -4,7 +4,7 @@ import { Text } from 'react-native-paper';
 import { useTranslation } from 'react-i18next';
 import type { InstagramPost } from '../../types/instagram';
 import { InstagramPostCard } from './InstagramPostCard';
-import { spacing } from '../../theme';
+import { colors, spacing } from '../../theme';
 
 interface InstagramPostListProps {
   posts: InstagramPost[];
@@ -17,7 +17,9 @@ export const InstagramPostList: React.FC<InstagramPostListProps> = ({ posts, onP
   if (posts.length === 0) {
     return (
       <View style={styles.empty}>
-        <Text variant="bodyMedium">{t('home.noInstagramPosts')}</Text>
+        <Text variant="bodyMedium" style={styles.emptyText}>
+          {t('home.noInstagramPosts')}
+        </Text>
       </View>
     );
   }
@@ -48,5 +50,8 @@ const styles = StyleSheet.create({
   empty: {
     padding: spacing.lg,
     alignItems: 'center',
+  },
+  emptyText: {
+    color: colors.olive,
   },
 });

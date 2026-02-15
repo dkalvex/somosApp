@@ -4,7 +4,7 @@ import { Text } from 'react-native-paper';
 import { useTranslation } from 'react-i18next';
 import type { YouTubeVideo } from '../../types/youtube';
 import { YouTubeVideoCard } from './YouTubeVideoCard';
-import { spacing } from '../../theme';
+import { colors, spacing } from '../../theme';
 
 interface YouTubeVideoListProps {
   videos: YouTubeVideo[];
@@ -17,12 +17,13 @@ export const YouTubeVideoList: React.FC<YouTubeVideoListProps> = ({ videos, onVi
   if (videos.length === 0) {
     return (
       <View style={styles.empty}>
-        <Text variant="bodyMedium">{t('home.noYouTubeVideos')}</Text>
+        <Text variant="bodyMedium" style={styles.emptyText}>
+          {t('home.noYouTubeVideos')}
+        </Text>
       </View>
     );
   }
 
-  // Using .map() instead of FlatList to avoid nested VirtualizedList warning
   return (
     <View style={styles.container}>
       {videos.map(video => (
@@ -44,5 +45,8 @@ const styles = StyleSheet.create({
   empty: {
     padding: spacing.lg,
     alignItems: 'center',
+  },
+  emptyText: {
+    color: colors.olive,
   },
 });

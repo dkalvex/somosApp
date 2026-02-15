@@ -55,11 +55,13 @@ export const LiveBanner: React.FC<LiveBannerProps> = ({ video, onPress }) => {
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: colors.primary,
+    backgroundColor: '#1A0505',
     marginHorizontal: spacing.md,
     marginTop: spacing.md,
     padding: spacing.md,
     borderRadius: borderRadius.lg,
+    borderWidth: 1,
+    borderColor: 'rgba(255,0,0,0.15)',
   },
   liveIndicator: {
     flexDirection: 'row',
@@ -76,14 +78,15 @@ const styles = StyleSheet.create({
   liveText: {
     color: colors.liveRed,
     fontWeight: '700',
+    letterSpacing: 2,
   },
   title: {
-    color: colors.white,
+    color: colors.cream,
     fontWeight: '600',
     marginBottom: spacing.xs,
   },
   watchText: {
-    color: colors.secondary,
+    color: colors.warmGray,
     fontWeight: '600',
   },
 });
